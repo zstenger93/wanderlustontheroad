@@ -1,0 +1,337 @@
+[
+  {
+    "id": "lonelyTree",
+    "file": "nature/DSC_3758.jpg",
+    "title": "Lonely Tree"
+  },
+  {
+    "id": "skiathos",
+    "file": "city/DSC_2469.jpg",
+    "title": "A greek morning"
+  },
+  {
+    "id": "pyramids",
+    "file": "travel/DSC_3976-2.jpg",
+    "title": "Back in time",
+    "category": "city"
+  },
+  {
+    "id": "fireman",
+    "file": "city/DSC_6844.jpg",
+    "title": "Don't play with fire!"
+  },
+  {
+    "id": "somlo1",
+    "file": "nature/DSC_6938.jpg",
+    "title": "Somlo sunset"
+  },
+  {
+    "id": "minimal",
+    "file": "minimal/DSC_6990-Enhanced-NR.jpg",
+    "title": "Art over the water"
+  },
+  {
+    "id": "minimal1",
+    "file": "minimal/DSC_7018-Enhanced-NR.jpg",
+    "title": "Countryside morning"
+  },
+  {
+    "id": "mountains",
+    "file": "mountains/DSC_0223-Pano.jpg",
+    "title": "When Mt. Fuji welcomes the sunrise"
+  },
+  {
+    "id": "newspaperman",
+    "file": "street/DSC_2971.jpg",
+    "title": "Newspaperman"
+  },
+  {
+    "id": "trainmotion",
+    "file": "street/DSC_1017.jpg",
+    "title": "The motion of my running mind"
+  },
+  {
+    "id": "neonshop",
+    "file": "street/DSC_1191.jpg",
+    "title": "Neonshop"
+  },
+  {
+    "id": "elevator",
+    "file": "street/DSC_1053.jpg",
+    "title": "A different perspective"
+  },
+  {
+    "id": "porsche",
+    "file": "street/DSC_1692.jpg",
+    "title": "Porsche left after itself"
+  },
+  {
+    "id": "guard",
+    "file": "street/DSC_1698.jpg",
+    "title": "Not on my watch!"
+  },
+  {
+    "id": "myhead",
+    "file": "street/DSC_2409.jpg",
+    "title": "My head!"
+  },
+  {
+    "id": "lookup",
+    "file": "street/DSC_2594.jpg",
+    "title": "Look up!"
+  },
+  {
+    "id": "realitycheck",
+    "file": "street/DSC_3017-2.jpg",
+    "title": "Reality check"
+  },
+  {
+    "id": "plane",
+    "file": "street/DSC_3008-2.jpg",
+    "title": "American sandwitch"
+  },
+  {
+    "id": "somlo",
+    "file": "nature/DSC_6940.jpg",
+    "title": "Somlo sunset"
+  },
+  {
+    "id": "face",
+    "file": "abstract/DSC_5531_2-2.jpg",
+    "title": "The face behind all"
+  },
+  {
+    "id": "morocco",
+    "file": "city/jpeg-optimizer_DSC_2912.jpg",
+    "title": "Morning in the labirinth"
+  },
+  {
+    "id": "ferrari",
+    "file": "city/jpeg-optimizer_DSC_3403.jpg",
+    "title": "Ferrari"
+  },
+  {
+    "id": "bpb",
+    "file": "city/jpeg-optimizer_DSC_4179.jpg",
+    "title": "Clouds over the citadell"
+  },
+  {
+    "id": "lightt",
+    "file": "city/jpeg-optimizer_DSC_6851.jpg",
+    "title": "The guiding light in the darkness"
+  },
+  {
+    "id": "rainw",
+    "file": "city/jpeg-optimizer_DSC_6882.jpg",
+    "title": "A rainy day"
+  },
+  {
+    "id": "foggydome",
+    "file": "city/jpeg-optimizer_DSC_6937.jpg",
+    "title": "When the past becomes foggy, the future is in danger"
+  },
+  {
+    "id": "godzilla",
+    "file": "city/jpeg-optimizer_DSC_8185.jpg",
+    "title": "Godzilla is back"
+  },
+  {
+    "id": "threetower",
+    "file": "city/jpeg-optimizer_DSC_8295.jpg",
+    "title": "Three tower"
+  },
+  {
+    "id": "cloudcatching",
+    "file": "minimal/jpeg-optimizer_DSC_1387.jpg",
+    "title": "Catching clouds"
+  },
+  {
+    "id": "muskateers",
+    "file": "minimal/jpeg-optimizer_DSC_3303-2.jpg",
+    "title": "The three musketeers"
+  },
+  {
+    "id": "longwalk",
+    "file": "nature/jpeg-optimizer_DSC_0187.jpg",
+    "title": "Sunrise at the shores"
+  },
+  {
+    "id": "birds",
+    "file": "nature/jpeg-optimizer_DSC_2720.jpg",
+    "title": "Pair"
+  },
+  {
+    "id": "sahara",
+    "file": "nature/jpeg-optimizer_DSC_3041.jpg",
+    "title": "At the end of the world"
+  },
+  {
+    "id": "bird",
+    "file": "nature/jpeg-optimizer_DSC_4138.jpg",
+    "title": "The poser"
+  },
+  {
+    "id": "fish",
+    "file": "nature/jpeg-optimizer_DSC_4231.jpg",
+    "title": "Fish warmup"
+  },
+  {
+    "id": "otthon",
+    "file": "nature/jpeg-optimizer_DSC_4978.jpg",
+    "title": "Home"
+  },
+  {
+    "id": "longbird",
+    "file": "nature/jpeg-optimizer_DSC_6160.jpg",
+    "title": "Lookout"
+  },
+  {
+    "id": "flyingbird",
+    "file": "nature/jpeg-optimizer_DSC_6181.jpg",
+    "title": "I sea my lunch there!"
+  },
+  {
+    "id": "bee",
+    "file": "nature/jpeg-optimizer_DSC_6215.jpg",
+    "title": "I can't Beelieve it!"
+  },
+  {
+    "id": "thesteeler",
+    "file": "nature/jpeg-optimizer_DSC_6236.jpg",
+    "title": "An attempt to steal"
+  },
+  {
+    "id": "snake",
+    "file": "nature/jpeg-optimizer_DSC_6427.jpg",
+    "title": "Snake the game"
+  },
+  {
+    "id": "rabbitcolor",
+    "file": "nature/jpeg-optimizer_DSC_6650-2.jpg",
+    "title": "Rabbit island"
+  },
+  {
+    "id": "screame",
+    "file": "portrait/jpeg-optimizer_DSC_1634.jpg",
+    "title": "I scream inside"
+  },
+  {
+    "id": "box",
+    "file": "portrait/jpeg-optimizer_DSC_6122-2.jpg",
+    "title": "Look! Someone is coming!"
+  },
+  {
+    "id": "reflection",
+    "file": "portrait/jpeg-optimizer_DSC_6182.jpg",
+    "title": "Reflection of knowledge"
+  },
+  {
+    "id": "letgo",
+    "file": "portrait/jpeg-optimizer_tryhard portrait.jpg",
+    "title": "Sometimes you just need to let it go"
+  },
+  {
+    "id": "whatdid",
+    "file": "street/jpeg-optimizer_DSC_4242.jpg",
+    "title": "What did she say I should buy?"
+  },
+  {
+    "id": "pick",
+    "file": "street/jpeg-optimizer_DSC_5244.jpg",
+    "title": "Which flower should I pick for mommy?"
+  },
+  {
+    "id": "music",
+    "file": "street/jpeg-optimizer_DSC_5591.jpg",
+    "title": "The song of the long night"
+  },
+  {
+    "id": "cat",
+    "file": "street/jpeg-optimizer_DSC_6470.jpg",
+    "title": "Leave me alone"
+  },
+  {
+    "id": "kids",
+    "file": "street/jpeg-optimizer_DSC_6782.jpg",
+    "title": "Kids on the way to school"
+  },
+  {
+    "id": "waiting",
+    "file": "street/jpeg-optimizer_DSC_7611.jpg",
+    "title": "Waiting"
+  },
+  {
+    "id": "walking",
+    "file": "street/jpeg-optimizer_DSC_8384.jpg",
+    "title": "The way home"
+  },
+  {
+    "id": "shifting",
+    "file": "street/jpeg-optimizer_DSC_9218.jpg",
+    "title": "Shifting reality"
+  },
+  {
+    "id": "taxi",
+    "file": "street/jpeg-optimizer_DSC_9507.jpg",
+    "title": "Taxi!"
+  },
+  {
+    "id": "cross",
+    "file": "street/jpeg-optimizer_DSC_9533.jpg",
+    "title": "Crossing minimalism"
+  },
+  {
+    "id": "jordan",
+    "file": "travel/jpeg-optimizer_DSC_3652.jpg",
+    "title": "Petra",
+    "category": "city"
+  },
+  {
+    "id": "caution",
+    "file": "travel/jpeg-optimizer_DSC_3682.jpg",
+    "title": "Fence of the nightlife",
+    "category": "street"
+  },
+  {
+    "id": "guidingtower",
+    "file": "travel/jpeg-optimizer_DSC_4381.jpg",
+    "title": "Guiding tower",
+    "category": "minimal"
+  },
+  {
+    "id": "monks",
+    "file": "travel/jpeg-optimizer_DSC_7642.jpg",
+    "title": "Monk ceremony",
+    "category": "street"
+  },
+  {
+    "id": "tokio",
+    "file": "city/DSC_1913.jpg",
+    "title": "Tokio sunset over the city"
+  },
+  {
+    "id": "past",
+    "file": "city/DSC_5059.jpg",
+    "title": "Reflection of the past"
+  },
+  {
+    "id": "zsolt",
+    "file": "me/me.jpg",
+    "title": "Zsolt, the photographer"
+  },
+  {
+    "id": "heartbeat-ultra",
+    "file": "me/heartbeat-ultra.jpg",
+    "title": "Heartbeat Ultra"
+  },
+  {
+    "id": "leipzig",
+    "file": "me/leipzig.jpg",
+    "title": "IRONMAN 70.3 Leipzig"
+  },
+  {
+    "id": "thun",
+    "file": "me/thun.jpg",
+    "title": "IRONMAN Switzerland, Thun"
+  }
+]
